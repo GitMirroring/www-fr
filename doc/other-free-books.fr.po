@@ -8,8 +8,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: other-free-books.html\n"
-"POT-Creation-Date: 2026-10-18 07:25+0000\n"
-"PO-Revision-Date: 2026-10-18 18:13+0200\n"
+"POT-Creation-Date: 2026-11-08 08:56+0000\n"
+"PO-Revision-Date: 2026-11-08 15:11+0100\n"
 "Last-Translator: Thérèse Godefroy <godef.th AT free.fr>\n"
 "Language-Team: French <trad-gnu@april.org>\n"
 "Language: fr\n"
@@ -735,10 +735,10 @@ msgstr "978-1565926547"
 
 #. type: Content of: <table><tr><td>
 msgid ""
-"<a href=\"http://www-cs-students.stanford.edu/~blynn/gitmagic/\">Git Magic</"
+"<a href=\"https://crypto.stanford.edu/~blynn//gitmagic/book.pdf\">Git Magic</"
 "a> (Also available in other languages)"
 msgstr ""
-"<a href=\"http://www-cs-students.stanford.edu/~blynn/gitmagic/\">Git Magic</"
+"<a href=\"https://crypto.stanford.edu/~blynn//gitmagic/book.pdf\">Git Magic</"
 "a> (aussi disponible en d'autres langues)"
 
 #. type: Content of: <table><tr><td>
@@ -878,11 +878,11 @@ msgstr ""
 "dans le <a href=\"/server/standards/README.translations.html\">guide de "
 "traduction</a> les infos nécessaires."
 
-# Pas de changement significatif en 2025 et 2026.
+# Pas de changement significatif en 2026.
 #. type: Content of: <div><p>
 msgid ""
 "Copyright &copy; 2000, 2001, 2003-2005, 2007-2009, 2011, 2012, 2013, "
-"2017-2019, 2023, 2024, 2025, 2026 Free Software Foundation, Inc."
+"2017-2019, 2023, 2024, 2026 Free Software Foundation, Inc."
 msgstr ""
 "Copyright &copy; 2000, 2001, 2003-2005, 2007-2009, 2011, 2012, 2013, "
 "2017-2019, 2023, 2024 Free Software Foundation, Inc."

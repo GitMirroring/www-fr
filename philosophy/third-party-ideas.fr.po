@@ -8,8 +8,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: third-party-ideas.html\n"
-"POT-Creation-Date: 2026-10-09 16:57+0000\n"
-"PO-Revision-Date: 2026-10-09 19:53+0200\n"
+"POT-Creation-Date: 2026-11-08 08:56+0000\n"
+"PO-Revision-Date: 2026-11-08 15:11+0100\n"
 "Last-Translator: Thérèse Godefroy <godef.th AT free.fr>\n"
 "Language-Team: French <trad-gnu@april.org>\n"
 "Language: fr\n"
@@ -948,19 +948,19 @@ msgstr ""
 #. #echo encoding='none' var='DATE' 
 #. type: Content of: <div><ul><li>
 msgid ""
-"<a href=\"https://besser.tsoa.nyu.edu/howard/Papers/pw-public-spaces.html\"> "
-"Intellectual Property: The Attack on Public Space in Cyberspace</a> (by "
-"Howard Besser)  &mdash; This article describes how various industries are "
-"using their leverage with copyright to make fewer locations on the Internet "
-"less and less public."
+"<a href=\"https://web.archive.org/web/20240606184930/https://besser.tsoa.nyu."
+"edu/howard/Papers/pw-public-spaces.html\"> Intellectual Property: The Attack "
+"on Public Space in Cyberspace</a> (by Howard Besser)  &mdash; This article "
+"describes how various industries are using their leverage with copyright to "
+"make fewer locations on the Internet less and less public."
 msgstr ""
-"<i><a href=\"https://besser.tsoa.nyu.edu/howard/Papers/pw-public-spaces.html"
-"\">Intellectual Property: The Attack on Public Space in Cyberspace</a></i> "
-"(Propriété intellectuelle : l'attaque de l'espace public dans le "
-"cyberspace), par Howard Besser – Cet article décrit comment différentes "
-"industries utilisent leur influence par le biais du copyright pour réduire "
-"le nombre des lieux publics sur Internet et les rendre de moins en moins "
-"publics."
+"<i><a href=\"https://web.archive.org/web/20240606184930/https://besser.tsoa."
+"nyu.edu/howard/Papers/pw-public-spaces.html\">Intellectual Property: The "
+"Attack on Public Space in Cyberspace</a></i> (Propriété intellectuelle : "
+"l'attaque de l'espace public dans le cyberspace), par Howard Besser – Cet "
+"article décrit comment différentes industries utilisent leur influence par "
+"le biais du copyright pour réduire le nombre des lieux publics sur Internet "
+"et les rendre de moins en moins publics."
 
 #. #set var='DATE' value='<span class="date-tag">
 #. [2001]</span>'
@@ -1646,13 +1646,13 @@ msgstr ""
 "dans le <a href=\"/server/standards/README.translations.html\">guide de "
 "traduction</a> les infos nécessaires."
 
-# Pas de changement significatif en 2025 et 2026.
+# Pas de changement significatif en 2026.
 #. type: Content of: <div><p>
 msgid ""
-"Copyright &copy; 1996-2009, 2015, 2022, 2023, 2024, 2025, 2026 Free Software "
-"Foundation, Inc."
+"Copyright &copy; 1996-2009, 2015, 2022, 2023, 2026 Free Software Foundation, "
+"Inc."
 msgstr ""
-"Copyright &copy; 1996-2009, 2015, 2022-2024 Free Software Foundation, Inc."
+"Copyright &copy; 1996-2009, 2015, 2022, 2023 Free Software Foundation, Inc."
 
 #. type: Content of: <div><p>
 msgid ""

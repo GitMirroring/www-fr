@@ -8,8 +8,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: 2000.html\n"
-"POT-Creation-Date: 2026-04-09 12:56+0000\n"
-"PO-Revision-Date: 2026-04-11 07:54+0200\n"
+"POT-Creation-Date: 2026-11-08 08:56+0000\n"
+"PO-Revision-Date: 2026-11-08 15:11+0100\n"
 "Last-Translator: Thérèse Godefroy <godef.th AT free.fr>\n"
 "Language-Team: French <trad-gnu@april.org>\n"
 "Language: fr\n"
@@ -164,17 +164,17 @@ msgstr ""
 msgid ""
 "It's worth mentioning that <a href=\"http://www.videolan.org/\">VideoLAN</a> "
 "was officially <a href=\"http://videolan.org/images/paper.jpeg\">released "
-"under the GPL</a> by <a href=\"http://www.ecp.fr/\">Ecole Centrale de Paris</"
-"a> for the occasion, after active lobbying from the IDEALX team and all the "
-"<a href=\"http://www.videolan.org/\">VideoLAN</a> project members involved "
-"in the operation."
+"under the GPL</a> by <a href=\"https://www.centralesupelec.fr/\">Ecole "
+"Centrale de Paris</a> for the occasion, after active lobbying from the "
+"IDEALX team and all the <a href=\"http://www.videolan.org/\">VideoLAN</a> "
+"project members involved in the operation."
 msgstr ""
 "Il est intéressant de noter que <a href=\"http://www.videolan.org/"
 "\">VideoLAN</a> a été officiellement <a href=\"http://videolan.org/images/"
-"paper.jpeg\">publié sous GPL</a> par l'<a href=\"http://www.ecp.fr/\">École "
-"Centrale de Paris</a> à cette occasion, après un lobbying intense de "
-"l'équipe IDEALX et des membres du projet <a href=\"http://www.videolan.org/"
-"\">VideoLAN</a> impliqués dans l'opération."
+"paper.jpeg\">publié sous GPL</a> par l'<a href=\"https://www.centralesupelec."
+"fr/\">École Centrale de Paris</a> à cette occasion, après un lobbying "
+"intense de l'équipe IDEALX et des membres du projet <a href=\"http://www."
+"videolan.org/\">VideoLAN</a> impliqués dans l'opération."
 
 #. type: Content of: <div><h3>
 msgid "Text Transcript of the Ceremony"
@@ -267,9 +267,7 @@ msgstr ""
 
 # Pas de changement significatif depuis 2001.
 #. type: Content of: <div><p>
-msgid ""
-"Copyright &copy; 2001, 2002, 2005, 2006, 2008, 2014, 2025, 2026 Free "
-"Software Foundation, Inc."
+msgid "Copyright &copy; 2001, 2026 Free Software Foundation, Inc."
 msgstr "Copyright &copy; 2001 Free Software Foundation, Inc."
 
 #. type: Content of: <div><p>
@@ -287,7 +285,7 @@ msgstr ""
 #. type: Content of: <div><div>
 msgid "*GNUN-SLOT: TRANSLATOR'S CREDITS*"
 msgstr ""
-"Traduction : ?<br />Révision : <a href=\"mailto:trad-gnu@april.org\">trad-"
+"Traduction : ?<br />Révision : <a href=\"mailto:trad-gnu@april.org\">trad-"
 "gnu@april.org</a>"
 
 #.  timestamp start 
