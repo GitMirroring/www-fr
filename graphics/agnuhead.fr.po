@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: agnuhead.html\n"
 "POT-Creation-Date: 2025-04-05 10:26+0000\n"
-"PO-Revision-Date: 2025-07-03 14:54+0200\n"
+"PO-Revision-Date: 2026-11-10 16:00+0100\n"
 "Last-Translator: Laurent Lyaudet <laurent.lyaudet@gmail.com>\n"
 "Language-Team: French <trad-gnu@april.org>\n"
 "Language: fr\n"
@@ -19,7 +19,7 @@ msgstr ""
 
 #. type: Content of: <title>
 msgid "A GNU Head by Etienne Suvasa - GNU Project - Free Software Foundation"
-msgstr "Tête de GNU, d'Etienne Stuvasa - Projet GNU - Free Software Foundation"
+msgstr "Tête de GNU d'Etienne Suvasa - Projet GNU - Free Software Foundation"
 
 #. type: Content of: <h2>
 msgid "A GNU Head"
