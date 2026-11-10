@@ -9,8 +9,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: body-include-1.html\n"
-"POT-Creation-Date: 2026-07-27 07:55+0000\n"
-"PO-Revision-Date: 2026-07-24 06:33+0200\n"
+"POT-Creation-Date: 2026-11-10 04:26+0000\n"
+"PO-Revision-Date: 2026-11-10 09:06+0100\n"
 "Last-Translator: Thérèse Godefroy <godef.th AT free.fr>\n"
 "Language-Team: French <trad-gnu@april.org>\n"
 "Language: fr\n"
@@ -18,43 +18,47 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#. type: Content of: <div>
+#. type: Content of: <div><p>
 msgid "<a class=\"skip\" href=\"#content\"><b>Skip to main text</b></a>"
 msgstr "<a class=\"skip\" href=\"#content\"><b>Lire l'article</b></a>"
 
-#. type: Content of: <div><form><div>
-msgid ""
-"<input name=\"postURL\" type=\"hidden\" value=\"\" /> <input type=\"hidden\" "
-"name=\"group[25]\" value=\"1\" /> <input name=\"cancelURL\" type=\"hidden\" "
-"value=\"https://crm.fsf.org/civicrm/profile?reset=1&amp;gid=31\" /> <input "
-"name=\"_qf_default\" type=\"hidden\" value=\"Edit:cancel\" />"
-msgstr ""
-"<input name=\"postURL\" type=\"hidden\" value=\"\" /> <input type=\"hidden\" "
-"name=\"group[25]\" value=\"1\" /> <input name=\"cancelURL\" type=\"hidden\" "
-"value=\"https://crm.fsf.org/civicrm/profile?reset=1&amp;gid=31\" /> <input "
-"name=\"_qf_default\" type=\"hidden\" value=\"Edit:cancel\" />"
+#. type: Content of: <div><div><p>
+msgid "<b>We are here to promote your freedom</b>"
+msgstr "<b>Nous sommes là pour défendre votre liberté</b>"
 
-#. type: Content of: <div><form><div><label>
-msgid "<a href=\"//www.fsf.org/fss\">Free Software Supporter</a>:"
-msgstr "<a href=\"//www.fsf.org/fss\">Free Software Supporter</a> (traduit) :"
-
-#. type: Content of: <div><form><div>
+#. #echo encoding='none' var='fr_link' 
+#. type: Content of: <div><div><p>
 msgid ""
-"<input type=\"text\" id=\"frmEmail\" name=\"email-Primary\" size=\"18\" "
-"maxlength=\"80\" value=\"email address\" onfocus=\"this.value=''\"/> <input "
-"type=\"submit\" name=\"_qf_Edit_next\" value=\"Sign up\" />"
+"Our work begins by asking ourselves, &ldquo;Is it free?&rdquo; because our "
+"purpose is to respect your individual user needs, autonomy, and right to "
+"decide for yourself.  We empower people to build a future built on <em>free "
+"software</em> that, above all, puts the user first.  By supporting our work, "
+"you help support everyone's rights."
 msgstr ""
-"<input type=\"text\" id=\"frmEmail\" name=\"email-Primary\" size=\"18\" "
-"maxlength=\"80\" value=\"adresse courriel\" onfocus=\"this.value=''\" /> "
-"<input type=\"submit\" name=\"_qf_Edit_next\" value=\"S'abonner\" />"
+"Notre travail commence avec cette question : « Est-ce libre ? » Parce que "
+"nous tenons à respecter vos besoins d'utilisateur individuel, autonomie et "
+"droit de décider par vous-même. Nous donnons aux gens le pouvoir de "
+"construire un avenir basé sur le <em>logiciel libre</em>, qui donne la "
+"priorité à l'utilisateur. En soutenant notre travail, vous contribuez à "
+"défendre les droits de chacun."
 
-#. type: Content of: <div><div>
-msgid ""
-"<a href=\"https://www.fsf.org/associate/support_freedom?"
-"referrer=4052\">JOIN&nbsp;THE&nbsp;FSF</a>"
-msgstr ""
-"<a href=\"https://www.fsf.org/associate/support_freedom?"
-"referrer=4052\">ADHÉRER À LA FSF</a>"
+#. type: Content of: <div><div><p>
+msgid "Please help us reach our goal of $400,000 USD!"
+msgstr "Aidez-nous à attendre notre objectif de 400 000 $ US !"
+
+#. #echo encoding='none'
+#.       var='fr_link' 
+#. type: Content of: <div><div><p>
+msgid "Donate"
+msgstr "Faire un don"
+
+#. #echo
+#.       encoding='none' var='a_close' 
+#. #echo encoding='none'
+#.       var='m_link' 
+#. type: Content of: <div><div><p>
+msgid "Read more"
+msgstr "En savoir plus"
 
 #. type: Content of: <div><p><a>
 msgid "<a href=\"/\">"
@@ -97,11 +101,38 @@ msgstr "<a href=\"#language-container\">"
 msgid "&nbsp;[Other languages]&nbsp;"
 msgstr " [Autres langues] "
 
+#~ msgid ""
+#~ "<input name=\"postURL\" type=\"hidden\" value=\"\" /> <input type=\"hidden"
+#~ "\" name=\"group[25]\" value=\"1\" /> <input name=\"cancelURL\" type="
+#~ "\"hidden\" value=\"https://crm.fsf.org/civicrm/profile?reset=1&amp;"
+#~ "gid=31\" /> <input name=\"_qf_default\" type=\"hidden\" value=\"Edit:"
+#~ "cancel\" />"
+#~ msgstr ""
+#~ "<input name=\"postURL\" type=\"hidden\" value=\"\" /> <input type=\"hidden"
+#~ "\" name=\"group[25]\" value=\"1\" /> <input name=\"cancelURL\" type="
+#~ "\"hidden\" value=\"https://crm.fsf.org/civicrm/profile?reset=1&amp;"
+#~ "gid=31\" /> <input name=\"_qf_default\" type=\"hidden\" value=\"Edit:"
+#~ "cancel\" />"
+
+#~ msgid "<a href=\"//www.fsf.org/fss\">Free Software Supporter</a>:"
+#~ msgstr ""
+#~ "<a href=\"//www.fsf.org/fss\">Free Software Supporter</a> (traduit) :"
+
+#~ msgid ""
+#~ "<input type=\"text\" id=\"frmEmail\" name=\"email-Primary\" size=\"18\" "
+#~ "maxlength=\"80\" value=\"email address\" onfocus=\"this.value=''\"/> "
+#~ "<input type=\"submit\" name=\"_qf_Edit_next\" value=\"Sign up\" />"
+#~ msgstr ""
+#~ "<input type=\"text\" id=\"frmEmail\" name=\"email-Primary\" size=\"18\" "
+#~ "maxlength=\"80\" value=\"adresse courriel\" onfocus=\"this.value=''\" /> "
+#~ "<input type=\"submit\" name=\"_qf_Edit_next\" value=\"S'abonner\" />"
+
+#~ msgid ""
+#~ "<a href=\"https://www.fsf.org/associate/support_freedom?"
+#~ "referrer=4052\">JOIN&nbsp;THE&nbsp;FSF</a>"
+#~ msgstr ""
+#~ "<a href=\"https://www.fsf.org/associate/support_freedom?"
+#~ "referrer=4052\">ADHÉRER À LA FSF</a>"
+
 #~ msgid "Join"
 #~ msgstr "Adhérer"
-
-#~ msgid "Read more"
-#~ msgstr "En savoir plus"
-
-#~ msgid "Donate"
-#~ msgstr "Faire un don"
