@@ -44,7 +44,7 @@ msgstr ""
 
 #. type: Content of: <div><div><p>
 msgid "Please help us reach our goal of $400,000 USD!"
-msgstr "<small>Aidez-nous à attendre notre objectif de 400 000 $ US !</small>"
+msgstr "<small>Aidez-nous à atteindre notre objectif de 400 000 $ US !</small>"
 
 #. #echo encoding='none'
 #.       var='fr_link' 
