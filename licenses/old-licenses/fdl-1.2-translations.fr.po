@@ -8,7 +8,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: fdl-1.2-translations.html\n"
-"POT-Creation-Date: 2024-05-27 08:58+0000\n"
+"POT-Creation-Date: 2026-11-25 18:00+0000\n"
 "PO-Revision-Date: 2025-07-03 14:54+0200\n"
 "Last-Translator: Laurent Lyaudet <laurent.lyaudet@gmail.com>\n"
 "Language-Team: French <trad-gnu@april.org>\n"
@@ -228,14 +228,6 @@ msgstr ""
 "<code>[es]</code> <a href=\"http://web.archive.org/web/20090512153701/http://"
 "curso-sobre.berlios.de/gfdles/gfdles.txt\">Espagnol</a>"
 
-#. type: Content of: <div><ul><li>
-msgid ""
-"<code>[pl]</code> <a href=\"http://gnu.org.pl/text/gfdl12-pl.html\">Polish</"
-"a> translation of the GFDL"
-msgstr ""
-"<code>[pl]</code> <a href=\"http://gnu.org.pl/text/gfdl12-pl.html"
-"\">Polonais</a>"
-
 #.  RT #2060637 
 #. type: Content of: <div><ul><li>
 msgid ""
@@ -314,10 +306,11 @@ msgstr ""
 # Pas de changement significatif en 2022 et 2024.
 #. type: Content of: <div><p>
 msgid ""
-"Copyright &copy; 1996-1999, 2011, 2012, 2015, 2022, 2024 Free Software "
+"Copyright &copy; 1996-1999, 2011, 2012, 2015, 2022, 2024, 2026 Free Software "
 "Foundation, Inc."
 msgstr ""
-"Copyright &copy; 1996-1999, 2011, 2012, 2015 Free Software Foundation, Inc."
+"Copyright &copy; 1996-1999, 2011, 2012, 2015, 2026 Free Software Foundation, "
+"Inc."
 
 #. type: Content of: <div><p>
 msgid ""

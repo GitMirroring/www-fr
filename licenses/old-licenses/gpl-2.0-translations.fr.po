@@ -8,7 +8,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: gpl-2.0-translations.html\n"
-"POT-Creation-Date: 2024-05-27 08:58+0000\n"
+"POT-Creation-Date: 2026-11-25 18:00+0000\n"
 "PO-Revision-Date: 2025-07-03 14:54+0200\n"
 "Last-Translator: Laurent Lyaudet <laurent.lyaudet@gmail.com>\n"
 "Language-Team: French <trad-gnu@april.org>\n"
@@ -234,14 +234,6 @@ msgstr ""
 
 #. type: Content of: <div><ul><li>
 msgid ""
-"<code>[pl]</code> <a href=\"http://gnu.org.pl/text/licencja-gnu.html"
-"\">Polish</a> translation of the GPL"
-msgstr ""
-"<code>[pl]</code> <a href=\"http://gnu.org.pl/text/licencja-gnu.html"
-"\">Polonais</a>"
-
-#. type: Content of: <div><ul><li>
-msgid ""
 "<code>[pt]</code> <a href=\"http://www.neoscopio.com/licenca_GPL_pt.txt"
 "\">Portuguese</a> translation of the GPL"
 msgstr ""
@@ -348,10 +340,11 @@ msgstr ""
 # Pas de changement significatif en 2023 et 2024.
 #. type: Content of: <div><p>
 msgid ""
-"Copyright &copy; 1996-1999, 2011, 2012, 2015, 2023, 2024 Free Software "
+"Copyright &copy; 1996-1999, 2011, 2012, 2015, 2023, 2024, 2026 Free Software "
 "Foundation, Inc."
 msgstr ""
-"Copyright &copy; 1996-1999, 2011, 2012, 2015 Free Software Foundation, Inc."
+"Copyright &copy; 1996-1999, 2011, 2012, 2015, 2026 Free Software Foundation, "
+"Inc."
 
 #. type: Content of: <div><p>
 msgid ""
