@@ -10,8 +10,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: open-source-misses-the-point.html\n"
-"POT-Creation-Date: 2024-01-01 05:26+0000\n"
-"PO-Revision-Date: 2025-07-19 16:25+0200\n"
+"POT-Creation-Date: 2026-12-06 08:26+0000\n"
+"PO-Revision-Date: 2026-12-06 15:05+0100\n"
 "Last-Translator: Thérèse Godefroy <godef.th AT free.fr>\n"
 "Language-Team: French <trad-gnu@april.org>\n"
 "Language: fr\n"
@@ -575,8 +575,8 @@ msgid ""
 "common is that they somehow invite people to participate.  They stretch the "
 "term so far that it only means &ldquo;participatory&rdquo; or &ldquo;"
 "transparent,&rdquo; or less than that.  At worst, it has <a href=\"https://"
-"www.nytimes.com/2013/03/17/opinion/sunday/morozov-open-and-closed.html\"> "
-"become a vacuous buzzword</a>."
+"web.archive.org/web/20250304105157/https://www.nytimes.com/2013/03/17/"
+"opinion/sunday/morozov-open-and-closed.html\"> become a vacuous buzzword</a>."
 msgstr ""
 "Le sens de l'expression « open source » a été élargi par son application à "
 "d'autres activités, entre autres l'administration publique, l'éducation et "
@@ -585,9 +585,9 @@ msgstr ""
 "chose que ces activités ont en commun est que, chacune à sa manière, elles "
 "invitent le public à participer. Tant et si bien qu'« open source » ne "
 "signifie plus que « participatif », « transparent » ou moins encore. À la "
-"limite, c'est devenu <a href=\"https://www.nytimes.com/2013/03/17/opinion/"
-"sunday/morozov-open-and-closed.html\">  une expression à la mode vide de "
-"sens</a>."
+"limite, c'est devenu <a href=\"https://web.archive.org/web/20250304105157/"
+"https://www.nytimes.com/2013/03/17/opinion/sunday/morozov-open-and-closed."
+"html\">  une expression à la mode vide de sens</a>."
 
 #. type: Content of: <div><h3>
 msgid "Different Values Can Lead to Similar Conclusions&mdash;but Not Always"
@@ -1099,9 +1099,10 @@ msgstr ""
 "dans le <a href=\"/server/standards/README.translations.html\">guide de "
 "traduction</a> les infos nécessaires."
 
-# Pas de changement significatif en 2024.
+# Pas de changement significatif en 2024 et 2026.
 #. type: Content of: <div><p>
-msgid "Copyright &copy; 2007, 2010, 2012-2016, 2019-2024 Richard Stallman"
+msgid ""
+"Copyright &copy; 2007, 2010, 2012-2016, 2019-2024, 2026 Richard Stallman"
 msgstr "Copyright &copy; 2007, 2010, 2012-2016, 2019-2023 Richard Stallman"
 
 #. type: Content of: <div><p>
